@@ -1,3 +1,7 @@
+
 [build]
   publish = "public"
   functions = "netlify/functions"
+
+[build.environment]
+  SECRETS_SCAN_OMIT_PATHS = "node_modules/@whatwg-node/fetch/CHANGELOG.md"
